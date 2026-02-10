@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center mb-4">Our Menu</h2>
+
+{% if items %}
+<div class="row">
+    {% for item in items %}
+    <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">{{ item.name }}</h5>
+                <h6 class="card-subtitle mb-2 text-muted">{{ item.category }}</h6>
+                <p class="card-text">{{ item.description }}</p>
+                <h4 class="text-primary">Rs. {{ item.price }}</h4>
+            </div>
+            <div class="card-footer bg-white border-top-0">
+                <a href="{{ url_for('order_item', item_id=item.id) }}" class="btn btn-success w-100" onclick="return confirm('Confirm order for {{ item.name }}?');">Order Now</a>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+    <div class="alert alert-info text-center">
+        No menu items available yet. Please check back later!
+    </div>
+{% endif %}
+{% endblock %}

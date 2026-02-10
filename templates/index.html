@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="p-5 mb-4 bg-dark text-white rounded-3 text-center" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-position: center;">
+    <div class="container-fluid py-5">
+        <h1 class="display-4 fw-bold">Welcome to The Hungry Adda</h1>
+        <p class="fs-4">Where Taste Meets Tradition. The best hangout spot in town for Momos, Burgers, and Coffee.</p>
+        <a href="{{ url_for('menu') }}" class="btn btn-warning btn-lg px-4 gap-3">Order Now</a>
+    </div>
+</div>
+
+<div class="row align-items-md-stretch mb-4">
+    <div class="col-md-6">
+        <div class="h-100 p-5 text-white bg-secondary rounded-3">
+            <h2>Our Specials</h2>
+            <p>From sizzling brownies to spicy C-Momos, our chefs prepare every dish with love and fresh ingredients. Check out our new weekend specials!</p>
+            <a href="{{ url_for('menu') }}" class="btn btn-outline-light" type="button">View Menu</a>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="h-100 p-5 bg-light border rounded-3">
+            <h2>Visit Us</h2>
+            <p><strong>Opening Hours:</strong><br>
+            Sun - Fri: 10:00 AM - 10:00 PM<br>
+            Saturday: Closed</p>
+            <p><strong>Location:</strong><br>
+            Kathmandu, Nepal</p>
+        </div>
+    </div>
+</div>
+
+<div class="row text-center py-5">
+    <div class="col-lg-4">
+        <h3>⚡ Fast Delivery</h3>
+        <p>Hungry? We deliver hot and fresh food to your doorstep in under 45 minutes.</p>
+    </div>
+    <div class="col-lg-4">
+        <h3>🥗 Fresh Ingredients</h3>
+        <p>We source our vegetables and meats daily from local markets to ensure top quality.</p>
+    </div>
+    <div class="col-lg-4">
+        <h3>🎉 Party Space</h3>
+        <p>Book "The Adda" for your birthdays and events. We have space for up to 50 people!</p>
+    </div>
+</div>
+
+{% endblock %}
